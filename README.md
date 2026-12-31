@@ -75,8 +75,9 @@ Animarvle is a free, modern Android streaming client built from the ground up fo
 <details>
 <summary><strong>Recent improvements</strong></summary>
 
-- **Hardwired Edge Resolver:** Streamlined Cloudflare edge relay resolution directly inside the source engine for sub-second startup times.
-- **Cloud Watchlist Synchronization:** Added Google Drive AppData cloud sync with deterministic last-write-wins conflict resolution.
+- **Provider Identity & Cloud Sync Hardening:** Isolated AniList vs. TMDB provider identity, TV/Movie kind, and anime classification across Details, My List, Drive sync, History, Search, and Schedule, with canonical `PROVIDER:KIND:ID` deduplication and tombstone keys.
+- **Subtitle Layout & Playback Recovery:** Consistent portrait/landscape subtitle sizing and positioning, thumbnail VTT filtering, bounded resolver I/O timeouts, non-anime `Default Dub` guard, and persistent Retry/Back error recovery on Details.
+- **Hardwired Edge Resolver & Signed Proxy:** Streamlined Cloudflare edge relay resolution directly inside the source engine with HMAC-SHA256 `PROXY_SECRET` URL signing and SSRF domain allowlisting.
 - **Franchise Relation Ordering:** Traverses prequel and sequel chains backward and forward to build strictly chronological season orders.
 - **Continuous Anime TMDB Saga Enrichment:** Single-entry continuous anime are enriched with all canonical TV sagas and arc titles.
 - **Smart Orientation Engine:** App-wide portrait lock with automatic full-screen landscape expansion upon physical device rotation during playback.

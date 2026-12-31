@@ -1,26 +1,26 @@
 {
-  "version_code": 7,
-  "version_name": "0.1.6",
-  "apk_url": "https://github.com/nd7hdyt/AniMarvle/releases/download/v0.1.6/Animarvle-Android-universal.apk",
-  "sha256": "1f7f5e1c7cd47b590cb7f1630cc516e7bfcbc42bac1941a91626c1b91d034089",
-  "release_notes": "🚀 v0.1.6 Metadata Identity Isolation, Subtitle & Player Recovery, and Sync Hardening\n• Metadata Identity & Sync: Separated ANILIST/TMDB provider, TV/Movie kind, and isAnime across My List, Google Drive sync, History, Search, Schedule, and Details; aligned MyListItem uniqueKey with poster/format inference so legacy items deduplicate and honor tombstones\n• Playback & Non-Anime Routing: Fixed non-anime movies (e.g. Ready Player One) triggering anime 'Dub unavailable — Play SUB' errors when Default Dub is enabled; added structured DUB→SUB fallback and adult anime SUB-only worker retry\n• Subtitle Pipeline & Layout: Fixed portrait/landscape subtitle sizing & positioning consistency, filtered preview/thumbnail VTT tracks, attached subtitles directly to MediaItem/CineSrc fetches, and added bounded I/O timeouts\n• TMDB Collision & Details Recovery: Guarded TMDB cross-kind fallback against title/kind collisions and added a persistent Retry/Back error screen on Details lookup failures\n• Edge Worker & CDN Security: Added direct-only bcdn playback preservation, HMAC-SHA256 signed proxy routes (PROXY_SECRET), SSRF domain allowlisting, and direct HentaiNi fallback",
-  "github_url": "https://github.com/nd7hdyt/AniMarvle/releases/tag/v0.1.6",
+  "version_code": 8,
+  "version_name": "0.1.7",
+  "apk_url": "https://github.com/nd7hdyt/AniMarvle/releases/download/v0.1.7/Animarvle-Android-universal.apk",
+  "sha256": "fccd31600b2d9f14b2050e5750a599e79f7236fffd11a912d73e4bd3f65b5f1a",
+  "release_notes": "🚀 v0.1.7 videm Movie & TV Resolver, Player HUD Rebuild & PhonoFilm Theme\n• Western Title Playback: Fully reverse-engineered the videm.cc/videm.buzz protocol (embed-page tokens → a=sources → signed a=play → XOR-decrypted stream URL) and added an on-device resolver so Avengers: Doomsday, Dune: Part Three, Inception and other movies/TV shows play again\n• Embed 403 Fix: videm now requires a Referer header on /embed/ pages; the resolver sends the embed URL as Referer (survives the videm.cc → videm.buzz redirect) and batches play mints 4-at-a-time with retry to avoid rate limits\n• Player HUD: 1:1 rebuild of the player overlay (vortex morph loading, action surfaces, server pills, episode grid) plus download notification icon\n• PhonoFilm Obsidian + Amber-Gold Theme: refreshed palette tokens, drawables, fonts and layouts across all screens\n• Docs & Tests: new docs/VIDEM_RESOLVER_REVERSE_ENGINEERING.md (findings, setbacks, tooling), DECISIONS Decision 56, CHANGELOG 0.1.7; AnimarvleStreamSourceTest fully passing",
+  "github_url": "https://github.com/nd7hdyt/AniMarvle/releases/tag/v0.1.7",
   "architectures": {
     "arm64-v8a": {
-      "apk_url": "https://github.com/nd7hdyt/AniMarvle/releases/download/v0.1.6/Animarvle-Android-arm64-v8a.apk",
-      "sha256": "638ef5ca71044be202b286206c16010631beb042ce18e21f51536ef7c0c3d3fd"
+      "apk_url": "https://github.com/nd7hdyt/AniMarvle/releases/download/v0.1.7/Animarvle-Android-arm64-v8a.apk",
+      "sha256": "0e03e986f9eceb3d47adc1065ee6887ad51cf1f072c166af50aff0d0c2a92828"
     },
     "armeabi-v7a": {
-      "apk_url": "https://github.com/nd7hdyt/AniMarvle/releases/download/v0.1.6/Animarvle-Android-armeabi-v7a.apk",
-      "sha256": "24bc80b7b8da7b2570b658e81884cee48ab8e22aea695b6489339164cd56ac95"
+      "apk_url": "https://github.com/nd7hdyt/AniMarvle/releases/download/v0.1.7/Animarvle-Android-armeabi-v7a.apk",
+      "sha256": "ffe1556374144a81e3d9276a25bc4016eee0382ccab0fb465aef490af0e88801"
     },
     "x86_64": {
-      "apk_url": "https://github.com/nd7hdyt/AniMarvle/releases/download/v0.1.6/Animarvle-Android-x86_64.apk",
-      "sha256": "5e643f6ca701144605055694e9fb0995cc051eb5f66cc91f91b202e55c284c8d"
+      "apk_url": "https://github.com/nd7hdyt/AniMarvle/releases/download/v0.1.7/Animarvle-Android-x86_64.apk",
+      "sha256": "31e4a07f6f8e956ea39d33030dee00f4e557c87b8a1cea3b03758fa968fc8b05"
     },
     "universal": {
-      "apk_url": "https://github.com/nd7hdyt/AniMarvle/releases/download/v0.1.6/Animarvle-Android-universal.apk",
-      "sha256": "1f7f5e1c7cd47b590cb7f1630cc516e7bfcbc42bac1941a91626c1b91d034089"
+      "apk_url": "https://github.com/nd7hdyt/AniMarvle/releases/download/v0.1.7/Animarvle-Android-universal.apk",
+      "sha256": "fccd31600b2d9f14b2050e5750a599e79f7236fffd11a912d73e4bd3f65b5f1a"
     }
   }
 }
